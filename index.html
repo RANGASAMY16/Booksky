@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booksky Cosmic Library</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background element for aesthetic -->
+    <div class="blob shape-1"></div>
+    <div class="blob shape-2"></div>
+    <div class="blob shape-3"></div>
+
+    <!-- Login Screen -->
+    <div id="login-screen" class="screen active">
+        <div class="login-container glass">
+            <h2 class="title-gradient">Welcome to Booksky</h2>
+            <p class="subtitle">Log in to your cosmic library</p>
+            <div class="input-group">
+                <input type="text" id="userid" placeholder="User ID (Any)" required>
+            </div>
+            <div class="input-group">
+                <input type="password" id="password" placeholder="Password (Any)" required>
+            </div>
+            <button id="login-btn" class="primary-btn">Login</button>
+            <p id="login-error" class="error-msg"></p>
+        </div>
+    </div>
+
+    <!-- Main Dashboard -->
+    <div id="main-app" class="screen">
+        <div class="nav-bar glass-nav">
+            <h1 class="title-gradient">Booksky</h1>
+            <button id="logout-btn" class="secondary-btn">Logout</button>
+        </div>
+
+        <!-- The white blank place requested by user -->
+        <div class="white-canvas">
+            <div class="book-place-continer" id="book-container-grid">
+                <!-- Initial static sample book -->
+                <div class="book-container glass-card">
+                    <h1>Mahabharat</h1>
+                    <h2>Valmiki</h2>
+                    <p>The महाभारत is an ancient Indian epic that narrates the legendary conflict between the Pandavas and the Kauravas, two royal families of the Kuru dynasty. It explores themes of duty, honor, loyalty, and fate.</p>
+                    <button class="delete-button">Delete</button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="add-button">
+            <button id="add-popup-btn">+</button>
+        </div>
+    </div>
+    
+    <!-- Popup Overlay and Form -->
+    <div class="overlay" id="popup-overlay"></div>
+    <div class="popup glass-popup" id="add-book-popup">
+        <h1 class="title-gradient">Add New Book</h1>
+        <div class="input-group">
+            <input type="text" id="book-name" placeholder="Book Name">
+        </div>
+        <div class="input-group">
+            <input type="text" id="author-name" placeholder="Author Name">
+        </div>
+        <div class="input-group">
+            <textarea id="book-desc" placeholder="Description"></textarea>
+        </div>
+        <div class="popup-actions">
+            <button class="add primary-btn">Save</button>
+            <button class="cancel secondary-btn">Cancel</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
